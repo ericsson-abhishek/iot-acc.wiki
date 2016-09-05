@@ -1,0 +1,1 @@
+![Auth Image](https://github.com/ericsson-abhishek/iot-acc/blob/master/Authentication.svg)
